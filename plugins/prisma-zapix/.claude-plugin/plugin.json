@@ -1,0 +1,8 @@
+{
+  "name": "prisma-zapix",
+  "version": "1.0.0",
+  "description": "Canais de WhatsApp do Prisma Zapix no Claude: listar canais, consultar status e enviar mensagens via MCP com OAuth.",
+  "author": { "name": "Prisma Codex" },
+  "homepage": "https://zapix.prismacodex.com/dashboard/mcp",
+  "keywords": ["whatsapp", "mcp", "zapix"]
+}

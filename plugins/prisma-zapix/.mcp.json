@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "zapix": {
+      "type": "http",
+      "url": "https://zapix.prismacodex.com/mcp"
+    }
+  }
+}
